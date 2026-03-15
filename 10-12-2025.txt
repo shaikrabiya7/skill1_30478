@@ -1,0 +1,304 @@
+Microsoft Windows [Version 10.0.26200.7171]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git list
+git: 'list' is not a git command. See 'git --help'.
+
+The most similar commands are
+        bisect
+        rev-list
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git --list
+unknown option: --list
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --global user.name "shaikrabiya7"
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --global user.email "2400030478@kluniversity.in"
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --list
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=schannel
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+pull.rebase=false
+credential.helper=manager
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=master
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+user.name=shaikrabiya7
+user.email=2400030478@kluniversity.in
+gui.recentrepo=C:/Users/HP/FEDFS104
+safe.directory=C:/
+core.repositoryformatversion=0
+core.filemode=false
+core.bare=false
+core.logallrefupdates=true
+core.symlinks=false
+core.ignorecase=true
+remote.origin.url=https://github.com/shaikrabiya7/fsad5.git
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --global --unset user.name
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --global --unset user.email
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --list
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=schannel
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+pull.rebase=false
+credential.helper=manager
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=master
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+gui.recentrepo=C:/Users/HP/FEDFS104
+safe.directory=C:/
+core.repositoryformatversion=0
+core.filemode=false
+core.bare=false
+core.logallrefupdates=true
+core.symlinks=false
+core.ignorecase=true
+remote.origin.url=https://github.com/shaikrabiya7/fsad5.git
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --global user.email "2400030478@kluniversity.in"
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch fend
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+  fend
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch Frontend
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+  Frontend
+  fend
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git checkout Frontend
+Switched to branch 'Frontend'
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+* Frontend
+  fend
+  master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git status
+On branch Frontend
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Frontend/
+        backend/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git add frontend/
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git status
+On branch Frontend
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   frontend/frontend.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        backend/
+
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git commit -m "frontend done"
+[Frontend ad28dce] frontend done
+ 1 file changed, 1 insertion(+)
+ create mode 100644 frontend/frontend.txt
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git remote add origin https://github.com/shaikrabiya7/fsad5.git
+error: remote origin already exists.
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push -u origin frontend
+info: please complete authentication in your browser...
+fatal: frontend cannot be resolved to branch
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push -u origin frontend
+fatal: frontend cannot be resolved to branch
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+* Frontend
+  fend
+  master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git checkout -b frontend
+fatal: a branch named 'frontend' already exists
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push -u origin frontend
+fatal: frontend cannot be resolved to branch
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push -u origin Frontend
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (7/7), 626 bytes | 156.00 KiB/s, done.
+Total 7 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'Frontend' on GitHub by visiting:
+remote:      https://github.com/shaikrabiya7/fsad5/pull/new/Frontend
+remote:
+To https://github.com/shaikrabiya7/fsad5.git
+ * [new branch]      Frontend -> Frontend
+branch 'Frontend' set up to track 'origin/Frontend'.
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push -u origin Frontend
+branch 'Frontend' set up to track 'origin/Frontend'.
+Everything up-to-date
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git checkout master
+Deletion of directory 'frontend' failed. Should I try again? (y/n) y
+Deletion of directory 'frontend' failed. Should I try again? (y/n) y
+Deletion of directory 'frontend' failed. Should I try again? (y/n) y
+Deletion of directory 'frontend' failed. Should I try again? (y/n) y
+Deletion of directory 'frontend' failed. Should I try again? (y/n) y
+Deletion of directory 'frontend' failed. Should I try again? (y/n) error: couldn't set 'HEAD'
+fatal: unable to update HEAD
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git checkout master
+Switched to branch 'master'
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+  Frontend
+  fend
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch backend
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+  Frontend
+  backend
+  fend
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git add backend/
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git commit -m "implementation"
+[master 71c8eca] implementation
+ 1 file changed, 1 insertion(+)
+ create mode 100644 backend/backendimp.txt
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push -u origin backend
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'backend' on GitHub by visiting:
+remote:      https://github.com/shaikrabiya7/fsad5/pull/new/backend
+remote:
+To https://github.com/shaikrabiya7/fsad5.git
+ * [new branch]      backend -> backend
+branch 'backend' set up to track 'origin/backend'.
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+  Frontend
+  backend
+  fend
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git checkout backend
+Switched to branch 'backend'
+Your branch is up to date with 'origin/backend'.
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git status
+On branch backend
+Your branch is up to date with 'origin/backend'.
+
+nothing to commit, working tree clean
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+  Frontend
+* backend
+  fend
+  master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git checkout master
+Switched to branch 'master'
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+  Frontend
+  backend
+  fend
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git merge Frontend -m "merged"
+Merge made by the 'ort' strategy.
+ frontend/frontend.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 frontend/frontend.txt
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git merge backend -m "backend merged"
+Already up to date.
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/shaikrabiya7/fsad5.git'
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push origin master
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (6/6), 611 bytes | 305.00 KiB/s, done.
+Total 6 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+remote:
+remote: Create a pull request for 'master' on GitHub by visiting:
+remote:      https://github.com/shaikrabiya7/fsad5/pull/new/master
+remote:
+To https://github.com/shaikrabiya7/fsad5.git
+ * [new branch]      master -> master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git status
+On branch master
+nothing to commit, working tree clean
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch -D Frontend
+Deleted branch Frontend (was ad28dce).
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch -D backend
+Deleted branch backend (was 1f2fcd2).
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push origin --delete frontend
+error: unable to delete 'frontend': remote ref does not exist
+error: failed to push some refs to 'https://github.com/shaikrabiya7/fsad5.git'
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push origin --delete Frontend
+To https://github.com/shaikrabiya7/fsad5.git
+ - [deleted]         Frontend
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push origin --delete backend
+To https://github.com/shaikrabiya7/fsad5.git
+ - [deleted]         backend
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>

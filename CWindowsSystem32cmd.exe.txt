@@ -1,0 +1,39 @@
+Microsoft Windows [Version 10.0.26200.7171]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git --version
+git version 2.50.1.windows.1
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git init
+Initialized empty Git repository in C:/Users/HP/OneDrive/exam11/Desktop/fsad5/.git/
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git config --global user.email "2400030478@kluniversity.in"
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git init
+Reinitialized existing Git repository in C:/Users/HP/OneDrive/exam11/Desktop/fsad5/.git/
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git add .
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git commit -m "first"
+[master (root-commit) 1f2fcd2] first
+ 1 file changed, 2 insertions(+)
+ create mode 100644 first.txt
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git branch
+* master
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git status
+On branch master
+nothing to commit, working tree clean
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git remote add origin https://github.com/shaikrabiya7/fsad5.git
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git status
+On branch master
+nothing to commit, working tree clean
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>git push -u origin master
+remote: Permission to shaikrabiya7/fsad5.git denied to shaikrabiya-478.
+fatal: unable to access 'https://github.com/shaikrabiya7/fsad5.git/': The requested URL returned error: 403
+
+C:\Users\HP\OneDrive\exam11\Desktop\fsad5>
